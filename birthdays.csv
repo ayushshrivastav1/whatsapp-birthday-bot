@@ -1,0 +1,4 @@
+name,phone,birthday,message,enabled
+Aarav Sharma,919876543210,1998-12-24,"Happy Birthday {name}! Hope you have an amazing {age}th birthday filled with happiness!",false
+Priya Verma,919123456789,01-15,"Happy Birthday {name}! Wishing you a fantastic year ahead!",false
+Rohan Patel,+91 99887 76655,2000-02-29,,false

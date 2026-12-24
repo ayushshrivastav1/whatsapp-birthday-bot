@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: birthday-whatsapp-bot
+    runtime: docker
+    plan: starter
+    healthCheckPath: /health
+    disk:
+      name: whatsapp-data
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: TIMEZONE
+        value: Asia/Kolkata
+      - key: SEND_TIME
+        value: "09:00"
+      - key: DATA_DIR
+        value: /data
+      - key: CATCH_UP_ON_START
+        value: "true"
+      - key: ADMIN_TOKEN
+        generateValue: true
